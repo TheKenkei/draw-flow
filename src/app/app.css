@@ -1,0 +1,6 @@
+ng-draw-flow {
+  block-size: 50vh;
+  inline-size: 50vh;
+  border: 1px solid black;
+  margin: auto;
+}

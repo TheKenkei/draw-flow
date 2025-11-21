@@ -1,0 +1,26 @@
+:host {
+  inline-size: 100%;
+  block-size: 100%;
+  display: block;
+  border: 1px solid black;
+}
+
+.input,
+.output {
+  position: absolute;
+  z-index: 1;
+}
+
+.input {
+  left: -0.5rem;
+  top: 0.25rem;
+}
+
+.output-wrapper {
+  position: relative;
+}
+
+.output {
+  right: -0.5rem;
+  top: 0;
+}
